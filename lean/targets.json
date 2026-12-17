@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012602-C766-ExactSuccessorChromaticTripleSystemsOmittingFiveConfigurations",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "c3854a87a58ee859fa0804056b396c12d865191db9e40371b85185e0cbeac23d",
+      "source": {
+        "revision": "1929a5a7061d4f9c101a1dbf14d716d343fba4bc",
+        "path": "README.md",
+        "sha256": "56149a8df8063f292ea600d2482baa8181c397991db0d26d56d54f7789720b16",
+        "authors": [
+          "Paul Erdős",
+          "Fred Galvin",
+          "András Hajnal"
+        ],
+        "locator": "Paul Erdős, Fred Galvin and András Hajnal, On set-systems having large chromatic number and not containing prescribed subsystems, Infinite and Finite Sets, vol. I, pp. 425–513 (1975). Theorem 11.6, clauses (1)–(3), printed pp. 476–477, scan pp. 52–53. The finite systems are specified in Diagram 1, Definition 10.3 and Definition 11.3.",
+        "prior_credit": "Erdős, Galvin and Hajnal construct one witness with exact chromatic cardinal and edge count for the five simultaneous exclusions."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every infinite cardinal $\\kappa$, there is a triple system with chromatic number exactly $\\kappa^+$ and exactly $2^\\kappa$ triples that simultaneously omits $\\mathcal T_1,\\mathcal T_3,\\mathcal T_4,\\mathcal T_7,\\mathcal T_8$.",
+          "title": "Exact successor chromatic triple systems omitting five finite configurations",
+          "value": "The frozen target can distinguish a shared witness with the stated edge count from five unrelated avoidance results."
+        },
+        "zh": {
+          "statement": "对每个无限基数 $\\kappa$，都存在色数恰为 $\\kappa^+$、超边数恰为 $2^\\kappa$ 的三元组系，同时避开 $\\mathcal T_1,\\mathcal T_3,\\mathcal T_4,\\mathcal T_7,\\mathcal T_8$。",
+          "title": "避开五种有限构形且色数恰为后继基数的三元组系",
+          "value": "冻结目标可核验同一个实例满足五项避形条件及指定的超边数。"
+        }
+      }
+    }
+  }
 }
